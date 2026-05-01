@@ -95,7 +95,7 @@ See also [[coding-style]] and [[deploy-to-production]].
 | Implementation | Language | Status |
 |---------------|----------|--------|
 | `amp-cli` | TypeScript | 🚧 Planned |
-| `amp-mcp` | TypeScript | 🚧 Planned |
+| [`amp-mcp`](implementations/amp-mcp) | TypeScript | 🚧 Initial implementation |
 | `amp-python` | Python | 🚧 Planned |
 
 Want to build an implementation? See the [spec](spec/README.md) and open an issue.
